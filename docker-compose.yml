@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: devops_plenger
+    ports:
+      - "8089:8089"
+    restart: unless-stopped
